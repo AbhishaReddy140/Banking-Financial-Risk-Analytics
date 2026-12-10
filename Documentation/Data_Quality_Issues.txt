@@ -1,0 +1,21 @@
+
+BANKING RISK ANALYTICS - DATA QUALITY ISSUE LOG
+
+1. Customer_Details:
+   - One duplicate customer record.
+   - Missing monthly income.
+   - Missing city.
+   - Invalid age of 150.
+   - Unusually high monthly income.
+   - Inconsistent employment type label.
+
+2. Loan_Applications:
+   - Inconsistent loan status labels.
+   - Missing interest rate.
+
+3. Repayment_History:
+   - Inconsistent payment status labels.
+   - Missing amount paid.
+   - Inconsistent due date format.
+
+All records are fictional and generated for training.
