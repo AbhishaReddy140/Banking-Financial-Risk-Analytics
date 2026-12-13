@@ -144,3 +144,12 @@ This project presents descriptive analysis of the available banking dataset. Fur
 ## Conclusion
 
 The Banking Financial Risk Analytics project demonstrates how Python, Excel, Power BI and local AI tools can be integrated to analyse banking data, monitor financial indicators and generate professional analytical reports.
+## Power BI Dashboard Pages
+
+The Power BI dashboard includes three analytical pages:
+
+1. Executive Financial Overview
+2. Loan Portfolio Analysis
+3. Repayment and Risk Analysis
+
+These pages help monitor banking performance, loan distribution and repayment risks.
